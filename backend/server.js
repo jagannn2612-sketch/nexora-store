@@ -159,7 +159,7 @@ app.post('/api/auth/send-otp', async (req, res) => {
     }
   }
 
-  const apiKey = process.env.RESEND_API_KEY;
+  const apiKey = (process.env.RESEND_API_KEY || '').trim();
   if (apiKey && !apiKey.includes('paste_your')) {
     try {
       const resend = new Resend(apiKey);
