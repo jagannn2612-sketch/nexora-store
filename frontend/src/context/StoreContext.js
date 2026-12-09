@@ -12,7 +12,7 @@ export const ACCENT_COLORS = [
   { name: 'Cyan', rgb: '6 182 212', hex: '#06b6d4' }
 ];
 
-export const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://nexora-store-keuc.onrender.com';
+export const API_URL = 'https://nexora-store-keuc.onrender.com';
 
 export function StoreProvider({ children }) {
   const [theme, setTheme] = useState('dark');
